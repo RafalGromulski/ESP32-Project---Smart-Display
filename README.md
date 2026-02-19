@@ -97,9 +97,9 @@ Row 3:  <DS18B20 Temp (int) °C>      <Last MQTT update HH:MM>
 
 | Function     | GPIO | Notes                |
 |--------------|------|----------------------|
+| DS18B20 DATA | 4    | +4.7 kΩ pull-up to 3.3 V |
 | OLED SDA     | 21   | I²C data             |
 | OLED SCL     | 22   | I²C clock            |
-| DS18B20 DATA | 4    | +4.7 kΩ pull-up to 3.3 V |
 | FAN MOSFET   | 23   | Gate, HIGH = ON      |
 
 
