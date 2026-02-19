@@ -83,7 +83,7 @@ Row 3:  <DS18B20 Temp (int) °C>      <Last MQTT update HH:MM>
 
 - **ESP32 DevKit (ESP-WROOM, CP2102, USB-C)**
 - **OLED 0.96" SSD1306** (128×64, I²C)
-- **DS18B20** (with 4.7 kΩ pull-up to 3.3 V)
+- **DS18B20 (1-Wire)** (with 4.7 kΩ pull-up to 3.3 V)
 - **N-MOSFET IRLZ44N** (GPIO23 gate) + flyback diode + passives
 - **5 V cooling fan (3010)**
 - **Solar supply**: 6 V / 1 W panel → Schottky diode → XL6009 (step-up) → LM2596S (step-down) → TP4056 → 2×18650 cells
